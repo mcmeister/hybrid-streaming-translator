@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hybrid Streaming Translator | RRHE</title>
+
+  <meta
+    name="description"
+    content="Hybrid Streaming Translator is an RRHE real-time spoken translation project combining streaming speech recognition, machine translation and synthesized speech."
+  >
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">RRHE</span>
+        <span class="brand-full">Red Rose Holland Export</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Technology</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#research">R&amp;D</a>
+        <a href="#status">Status</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main>
+
+    <section class="hero translator-hero">
+      <div class="container hero-content">
+
+        <p class="eyebrow">RRHE APPLIED AI</p>
+
+        <h1>
+          Hybrid Streaming
+          <span>Translator.</span>
+        </h1>
+
+        <p class="hero-copy">
+          Real-time spoken communication across languages.
+        </p>
+
+        <p class="hero-copy">
+          Hybrid Streaming Translator is an RRHE research and product
+          development project combining streaming speech recognition,
+          machine translation and synthesized speech into a continuous
+          low-latency conversation pipeline.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#status">
+            View development status
+          </a>
+
+          <a class="button button-secondary" href="#architecture">
+            Explore architecture
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="section">
+      <div class="container translator-showcase">
+
+        <div class="translator-showcase-copy">
+          <p class="eyebrow">WORKING PROTOTYPE</p>
+
+          <h2>
+            The core pipeline is already operational.
+          </h2>
+
+          <p>
+            The current prototype performs streaming speech recognition,
+            translation and spoken output as one connected system.
+          </p>
+
+          <p>
+            Development is now focused on language expansion, recognition
+            quality, latency, model optimization and deployment rather than
+            proving the basic concept.
+          </p>
+        </div>
+
+        <div class="translator-showcase-media">
+          <img
+            src="assets/translator.jpg"
+            alt="Hybrid Streaming Translator prototype running on a mobile device"
+          >
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="section" id="architecture">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">ARCHITECTURE</p>
+
+          <h2>
+            Built as a streaming language pipeline.
+          </h2>
+
+          <p>
+            The system is designed around independent components that can
+            be improved, replaced and optimized without rebuilding the
+            entire product.
+          </p>
+        </div>
+
+
+        <div class="capability-grid translator-architecture-grid">
+
+          <article class="capability-card">
+            <p class="card-number">01</p>
+
+            <h3>Streaming ASR</h3>
+
+            <p>
+              Continuous speech recognition converts incoming audio into
+              incremental text with an emphasis on low latency and realistic
+              speaking conditions.
+            </p>
+          </article>
+
+
+          <article class="capability-card">
+            <p class="card-number">02</p>
+
+            <h3>Translation Pipeline</h3>
+
+            <p>
+              Translation routes can use direct language models where
+              appropriate or bridge unsupported language pairs through an
+              intermediate language such as English.
+            </p>
+          </article>
+
+
+          <article class="capability-card">
+            <p class="card-number">03</p>
+
+            <h3>Speech Output</h3>
+
+            <p>
+              Translated text is converted back into spoken output to keep
+              the interaction conversational rather than text-only.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="section evolution-section">
+      <div class="container evolution-grid">
+
+        <div>
+          <p class="eyebrow">LANGUAGE ROUTING</p>
+
+          <h2>
+            We do not require a dedicated model for every language pair.
+          </h2>
+        </div>
+
+        <div class="evolution-copy">
+          <p>
+            Where a high-quality direct translation model exists, the system
+            can use it directly.
+          </p>
+
+          <p>
+            Where it does not, Hybrid Streaming Translator can bridge the
+            conversation through another supported language. For example,
+            Thai to Russian can be processed as Thai to English to Russian.
+          </p>
+
+          <p>
+            This approach reduces the number of dedicated models required
+            while allowing the language network to expand progressively.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="section translator-section" id="status">
+      <div class="container translator-panel">
+
+        <div class="translator-copy">
+          <p class="eyebrow">DEVELOPMENT STATUS</p>
+
+          <h2>From prototype to language expansion.</h2>
+
+          <p class="translator-lead">
+            The translator is functional today.
+          </p>
+
+          <p>
+            Current engineering work is concentrated on improving speech
+            recognition, expanding language support, evaluating translation
+            quality and preparing the mobile implementation for practical use.
+          </p>
+
+          <p>
+            English and Russian provide the existing development baseline.
+            Thai is the first major additional language target for development
+            and demonstration in Thailand.
+          </p>
+        </div>
+
+
+        <div class="translator-status">
+          <p class="status-label">CURRENT STATE</p>
+
+          <div class="status-row">
+            <span>Core pipeline</span>
+            <strong>Operational</strong>
+          </div>
+
+          <div class="status-row">
+            <span>Existing baseline</span>
+            <strong>English · Russian</strong>
+          </div>
+
+          <div class="status-row">
+            <span>Next language focus</span>
+            <strong>Thai</strong>
+          </div>
+
+          <div class="status-row">
+            <span>Processing model</span>
+            <strong>Local + hybrid</strong>
+          </div>
+
+          <div class="status-row">
+            <span>Initial deployment</span>
+            <strong>Mobile</strong>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="section" id="research">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">CURRENT R&amp;D</p>
+
+          <h2>
+            Focused model development and evaluation.
+          </h2>
+        </div>
+
+
+        <div class="research-list">
+
+          <div class="research-item">
+            <span>01</span>
+            <strong>Multilingual speech-recognition adaptation</strong>
+          </div>
+
+          <div class="research-item">
+            <span>02</span>
+            <strong>Thai ASR evaluation and optimization</strong>
+          </div>
+
+          <div class="research-item">
+            <span>03</span>
+            <strong>Incremental translation quality</strong>
+          </div>
+
+          <div class="research-item">
+            <span>04</span>
+            <strong>Streaming latency and segmentation</strong>
+          </div>
+
+          <div class="research-item">
+            <span>05</span>
+            <strong>Model compression and mobile deployment</strong>
+          </div>
+
+          <div class="research-item">
+            <span>06</span>
+            <strong>Controlled GPU training and evaluation</strong>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="section evolution-section">
+      <div class="container evolution-grid">
+
+        <div>
+          <p class="eyebrow">DEVELOPMENT INFRASTRUCTURE</p>
+
+          <h2>
+            Local development. Focused accelerated computing.
+          </h2>
+        </div>
+
+        <div class="evolution-copy">
+          <p>
+            RRHE maintains its own development infrastructure for software
+            engineering, dataset preparation, pipeline testing, model
+            evaluation and deployment work.
+          </p>
+
+          <p>
+            High-performance GPU infrastructure is used selectively where
+            model training and large-scale experimentation require
+            substantially greater computational capacity.
+          </p>
+
+          <p>
+            Training datasets, configurations, checkpoints and evaluation
+            results remain part of a persistent RRHE development pipeline;
+            cloud compute is used as replaceable accelerated infrastructure.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="section company-section">
+      <div class="container company-grid">
+
+        <div>
+          <p class="eyebrow">PRODUCT DIRECTION</p>
+
+          <h2>
+            Mobile first.
+            <br>
+            Dedicated hardware later.
+          </h2>
+        </div>
+
+        <div class="company-copy">
+          <p>
+            The first product implementation is being developed around
+            mobile devices, allowing the complete translation experience to
+            be tested and refined using readily available hardware.
+          </p>
+
+          <p>
+            The same technology can later support dedicated configurations
+            for continuous hands-free translation and other environments
+            where conventional mobile interaction is not ideal.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div>
+        <strong>RRHE</strong>
+        <p>Red Rose Holland Export Co., Ltd.</p>
+      </div>
+
+      <div class="footer-right">
+        <p>Thailand</p>
+        <p>Technology · Software · Applied AI</p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
